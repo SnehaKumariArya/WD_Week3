@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sneha Kumari | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <h1>Sneha Kumari</h1>
+      <nav aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" id="themeToggle" aria-label="Toggle dark or light mode">Light Mode</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a B.Tech Electronics &amp; Communication Engineering student at Central University of Karnataka,
+        building clean web applications, signal processing visualizers, and practical machine learning tools.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li><strong>Frontend:</strong> Semantic HTML5, CSS3, Tailwind CSS, JavaScript, React</li>
+        <li><strong>Backend:</strong> Python, Flask, FastAPI, Node.js, SQLite</li>
+        <li><strong>ML &amp; Tools:</strong> TensorFlow, PyTorch, OpenCV, VS Code, Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>SilentComm</h3>
+          <p>DSP and 1D-CNN + BiLSTM prototype converting subvocalized sEMG signals into text and audio.</p>
+        </article>
+        <article class="card">
+          <h3>Adaptive Modulation Suite</h3>
+          <p>ML-enhanced telemetry simulator and protocol threat detector for Data Communication &amp; Networks.</p>
+        </article>
+        <article class="card">
+          <h3>Mudra-Setu</h3>
+          <p>Real-time Indian Sign Language gesture recognition app with regional speech output and SOS alerts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" />
+        <p id="emailError" class="error-msg" role="alert"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="3" placeholder="Write your message"></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="formStatus" class="success-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <button type="button" id="backToTop" aria-label="Back to top">&uarr; Top</button>
+
+  <footer>
+    <img src="https://via.placeholder.com/28x28/38bdf8/0b1120?text=SK" alt="Sneha Kumari portfolio icon" width="28" height="28" />
+    <span>
+      &copy; 2026 Sneha Kumari &bull; Reference:
+      <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax" target="_blank" rel="noopener noreferrer">MDN HTML Basics</a>
+    </span>
+  </footer>
+</body>
+</html>
